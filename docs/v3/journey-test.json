@@ -1,0 +1,17 @@
+{
+  "journey": "pickup",
+  "departure": "2026-12-15T10:00",
+  "pickup": {"text": "Noi Bai International Airport", "place_id": "ChIJU8SvORUCNTERtCYCUqP64OY"},
+  "dropoff": {"text": "Lotte Mall West Lake Hanoi", "place_id": "ChIJUbIGljCrNTERLBY3VnufQus"},
+  "round_trip": false,
+  "return_departure": "",
+  "stops": [],
+  "adults": 1,
+  "children": 0,
+  "infants": 0,
+  "suitcases": 1,
+  "carry_on": 0,
+  "water": false,
+  "meet_greet": false,
+  "currency": "VND"
+}

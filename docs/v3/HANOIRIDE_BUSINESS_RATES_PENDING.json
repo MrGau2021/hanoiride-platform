@@ -1,0 +1,45 @@
+{
+  "status": "BUSINESS_RATES_CONFIRMED_NEEDS_AIRPORT_PLACE_IDS_AND_DEPLOYMENT",
+  "publish": false,
+  "currency": "VND",
+  "price_basis": "per_vehicle_one_way",
+  "price_basis_needs_confirmation": false,
+  "included_meters": 29000,
+  "extra_per_km_vnd": 15000,
+  "extra_distance_rounding": "prorate_by_meter_round_up_to_whole_vnd",
+  "categories": [
+    {
+      "id": "sedan",
+      "name": "Sedan",
+      "passengers": 4,
+      "suitcases": 3,
+      "airport_to_hanoi": 400000,
+      "hanoi_to_airport": 350000
+    },
+    {
+      "id": "suv_mpv",
+      "name": "SUV / MPV",
+      "passengers": 6,
+      "suitcases": 5,
+      "airport_to_hanoi": 450000,
+      "hanoi_to_airport": 400000
+    },
+    {
+      "id": "van",
+      "name": "Van",
+      "passengers": 15,
+      "suitcases": 10,
+      "airport_to_hanoi": 600000,
+      "hanoi_to_airport": 550000,
+      "requires_capacity_database_migration": true
+    }
+  ],
+  "service_area": "Configured Noi Bai Place IDs at exactly one endpoint; road distance from Google; respect configured maximum distance and restricted areas",
+  "airport_fees_included": true,
+  "tolls_included": true,
+  "night_surcharge": {"start": "00:00", "end_exclusive": "05:00", "timezone": "Asia/Ho_Chi_Minh", "amount_vnd": 50000},
+  "name_sign": {"optional": true, "pickup_only": true, "amount_vnd": 50000},
+  "water": {"optional": true, "both_directions": true, "per_passenger_vnd": 10000},
+  "carry_on_capacity": null,
+  "note": "Business reference, not an admin import payload. Apply the built-in airport tariff preset after entering verified airport Place IDs. Carry-on capacity remains unconfirmed; preset uses 0 carry-on bags so additional bags require operator review."
+}

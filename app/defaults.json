@@ -1,0 +1,272 @@
+{
+  "brand": {
+    "key": "hanoiride",
+    "name": "HanoiRide",
+    "shortName": "HR",
+    "english": "HanoiRide",
+    "slogan": "Your Journey Starts Here.",
+    "domain": "quocte.noibainow.com",
+    "url": "https://quocte.noibainow.com",
+    "phone": "+84 922 399 222",
+    "hotline": "84922399222",
+    "internationalPhone": "+84922399222",
+    "phoneLink": "tel:+84922399222",
+    "zalo": "https://zalo.me/0922399222",
+    "email": "vietnam24hgroup@gmail.com",
+    "locale": "en-US",
+    "currency": "USD",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "businessHours": null,
+    "address": null,
+    "legal": {
+      "name": null,
+      "taxId": null,
+      "registeredAddress": null,
+      "operatingAddress": null,
+      "license": null,
+      "status": "needs_verification"
+    },
+    "policies": {
+      "cancellation": null,
+      "refund": null,
+      "terms": null,
+      "privacy": null,
+      "status": "needs_verification"
+    },
+    "areas": [
+      "Noi Bai International Airport",
+      "Hanoi",
+      "Ha Long Bay",
+      "Ninh Binh",
+      "Sapa"
+    ],
+    "logos": {
+      "primary": "/brand/logo-primary.svg",
+      "horizontal": "/brand/logo-horizontal.svg",
+      "dark": "/brand/logo-dark.svg",
+      "light": "/brand/logo-light.svg",
+      "symbol": "/brand/logo-symbol.svg",
+      "favicon": "/brand/favicon.svg",
+      "apple": "/brand/apple-touch-icon.png",
+      "og": "/brand/og-default.jpg"
+    },
+    "images": {
+      "heroDesktop": "/images/hero/home-desktop.webp",
+      "heroMobile": "/images/hero/home-mobile.webp",
+      "airport": "/images/hero/airport-transfer.webp",
+      "hanoi": "/images/hero/hanoi-transfer.webp",
+      "hanam": "/images/hero/hanam-transfer.webp"
+    },
+    "metadata": {
+      "title": "HanoiRide | Premium Airport Transfers in Vietnam",
+      "description": "Book a private airport transfer from Noi Bai International Airport to Hanoi and destinations across northern Vietnam."
+    },
+    "storage": {
+      "consent": "transfer24h-tracking-consent",
+      "consentEvent": "transfer24h-consent",
+      "conversion": "transfer24h-conversion-"
+    },
+    "social": {
+      "facebook": null,
+      "tiktok": null,
+      "instagram": null,
+      "zaloOA": null
+    }
+  },
+  "routes": [
+    {
+      "slug": "ha-noi-ha-nam",
+      "origin": "Hà Nội",
+      "destination": "Hà Nam",
+      "airport": false,
+      "range": false,
+      "description": "Di chuyển từ Hà Nội về Hà Nam với xe ghép hoặc xe riêng. Địa chỉ đón, điểm trả và báo giá được xác nhận riêng theo nhu cầu.",
+      "image": "hanam"
+    },
+    {
+      "slug": "noi-bai-ha-nam",
+      "origin": "Sân bay Nội Bài",
+      "destination": "Hà Nam",
+      "airport": true,
+      "range": false,
+      "description": "Gửi giờ hạ cánh, nhà ga và hành lý để được tư vấn xe từ Nội Bài về Hà Nam. Chuyến đi và giá được xác nhận trước khi đón.",
+      "image": "airport"
+    },
+    {
+      "slug": "ha-nam-ha-noi",
+      "origin": "Hà Nam",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": false,
+      "description": "Kết nối Hà Nam với thủ đô, linh hoạt lựa chọn xe ghép tiết kiệm hoặc bao xe riêng. Cung cấp địa chỉ cụ thể để nhà xe tư vấn điểm đón phù hợp.",
+      "image": "hanoi"
+    },
+    {
+      "slug": "ha-nam-noi-bai",
+      "origin": "Hà Nam",
+      "destination": "Sân bay Nội Bài",
+      "airport": true,
+      "range": false,
+      "description": "Di chuyển đến sân bay Nội Bài. Khi đặt xe, hãy cung cấp giờ bay, nhà ga và hành lý để nhà xe tư vấn giờ khởi hành. Chưa có thời gian đặt trước cố định.",
+      "image": "airport"
+    },
+    {
+      "slug": "phu-ly-ha-noi",
+      "origin": "Phủ Lý",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": false,
+      "description": "Dịch vụ xe từ Phủ Lý đi Hà Nội. Vui lòng ghi rõ xã/phường và địa chỉ trả tại Hà Nội; phạm vi đón tận nơi và giờ đón sẽ được tư vấn theo hành trình thực tế.",
+      "image": "hanam"
+    },
+    {
+      "slug": "thanh-son-que-ha-noi",
+      "origin": "Thanh Sơn, TT Quế",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": false,
+      "description": "Dịch vụ xe từ Thanh Sơn, TT Quế đi Hà Nội. Vui lòng ghi rõ xã/phường và địa chỉ trả tại Hà Nội; phạm vi đón tận nơi và giờ đón sẽ được tư vấn theo hành trình thực tế.",
+      "image": "hanam"
+    },
+    {
+      "slug": "thi-son-ha-noi",
+      "origin": "Thi Sơn",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": false,
+      "description": "Dịch vụ xe từ Thi Sơn đi Hà Nội. Vui lòng ghi rõ xã/phường và địa chỉ trả tại Hà Nội; phạm vi đón tận nơi và giờ đón sẽ được tư vấn theo hành trình thực tế.",
+      "image": "hanam"
+    },
+    {
+      "slug": "kha-phong-ba-sao-ha-noi",
+      "origin": "Khả Phong, Ba Sao",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": false,
+      "description": "Dịch vụ xe từ Khả Phong, Ba Sao đi Hà Nội. Vui lòng ghi rõ xã/phường và địa chỉ trả tại Hà Nội; phạm vi đón tận nơi và giờ đón sẽ được tư vấn theo hành trình thực tế.",
+      "image": "hanam"
+    },
+    {
+      "slug": "thanh-liem-ha-noi",
+      "origin": "Thanh Liêm",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": true,
+      "description": "Dịch vụ xe từ Thanh Liêm đi Hà Nội. Vui lòng ghi rõ xã/phường và địa chỉ trả tại Hà Nội; phạm vi đón tận nơi và giờ đón sẽ được tư vấn theo hành trình thực tế.",
+      "image": "hanam"
+    },
+    {
+      "slug": "ly-nhan-binh-luc-ha-noi",
+      "origin": "Lý Nhân, Bình Lục",
+      "destination": "Hà Nội",
+      "airport": false,
+      "range": true,
+      "description": "Dịch vụ xe từ Lý Nhân, Bình Lục đi Hà Nội. Vui lòng ghi rõ xã/phường và địa chỉ trả tại Hà Nội; phạm vi đón tận nơi và giờ đón sẽ được tư vấn theo hành trình thực tế.",
+      "image": "hanam"
+    }
+  ],
+  "pages": {
+    "gioi-thieu": {
+      "title": "Đi gần hay xa, chọn cách đi phù hợp.",
+      "description": "XE GHÉP 24H — thương hiệu dịch vụ xe ghép, xe riêng và đưa đón sân bay theo định hướng độc lập.",
+      "sections": [
+        [
+          "Một lựa chọn cho hành trình của bạn",
+          "XE GHÉP 24H kết nối nhu cầu di chuyển giữa Hà Nội, Hà Nam và sân bay Nội Bài. Bạn có thể gửi yêu cầu xe ghép, xe riêng 4–5 chỗ, xe 7 chỗ hoặc xe hợp đồng theo chuyến."
+        ],
+        [
+          "Tư vấn theo nhu cầu thực tế",
+          "Địa chỉ đón trả, ngày giờ đi, số hành khách và hành lý giúp xác định phương án phù hợp. Giá và thời gian đón chỉ được chốt khi nhân viên liên hệ xác nhận."
+        ],
+        [
+          "Nhận diện thương hiệu độc lập",
+          "XE GHÉP 24H và 24H TRANSFER là tên nhận diện được đề xuất cho dự án, chưa phải tên pháp nhân được xác minh. Tên 24H không phải cam kết hoạt động 24/7. Giờ hoạt động, thông tin pháp lý và năng lực phương tiện sẽ được công bố khi được xác nhận."
+        ]
+      ]
+    },
+    "chinh-sach-dat-xe": {
+      "title": "Thông tin trước khi đặt xe",
+      "description": "Quy trình gửi yêu cầu và xác nhận hành trình.",
+      "sections": [
+        [
+          "Yêu cầu chưa phải chuyến đã xác nhận",
+          "Sau khi yêu cầu được lưu, nhân viên sẽ liên hệ để tư vấn giá, giờ đón và phương tiện. Không mặc định giữ chỗ hay xác nhận chuyến chỉ từ thao tác gửi form."
+        ],
+        [
+          "Giá và điều kiện dịch vụ",
+          "Chỉ hiển thị giá đã được xác nhận cho thương hiệu này. Chiều về, khứ hồi và các nhu cầu chưa có giá cấu hình sẽ được tư vấn riêng. Website chưa thu tiền trực tuyến."
+        ],
+        [
+          "Chính sách đang chờ phê duyệt",
+          "Điều kiện đặt cọc, hủy, thay đổi, hoàn tiền và phụ phí chưa được chủ doanh nghiệp phê duyệt. Trang này không công bố các chính sách đó như điều khoản chính thức. Hãy liên hệ để được giải thích trước khi chốt chuyến."
+        ]
+      ]
+    },
+    "chinh-sach-bao-mat": {
+      "title": "Thông tin xử lý dữ liệu",
+      "description": "Minh bạch về thông tin cần thiết khi gửi yêu cầu.",
+      "sections": [
+        [
+          "Thông tin bạn cung cấp",
+          "Form sử dụng tên, số điện thoại, địa chỉ đón trả, thời gian và nhu cầu di chuyển để xử lý yêu cầu. Chỉ gửi thông tin cần thiết cho chuyến đi. Không gửi PII thô đến công cụ đo lường."
+        ],
+        [
+          "Chính sách chính thức chưa công bố",
+          "Chủ doanh nghiệp cần xác nhận đơn vị kiểm soát dữ liệu, thời hạn lưu giữ, nhà cung cấp xử lý và quy trình quyền dữ liệu trước khi vận hành công khai. Nội dung này mô tả chức năng hiện tại, không thay thế chính sách pháp lý đã được duyệt."
+        ],
+        [
+          "Liên hệ về dữ liệu",
+          "Bạn có thể liên hệ qua hotline hoặc email được niêm yết để trao đổi về thông tin đã gửi. Không có dữ liệu cá nhân được lưu vào localStorage của luồng đặt xe. Công cụ quảng cáo chỉ được bật sau cấu hình và đồng ý đo lường."
+        ]
+      ]
+    },
+    "dieu-khoan-su-dung": {
+      "title": "Thông tin sử dụng website",
+      "description": "Tình trạng điều khoản và thông tin dịch vụ.",
+      "sections": [
+        [
+          "Thông tin tham khảo",
+          "Website giúp chọn tuyến, tìm hiểu loại dịch vụ và gửi yêu cầu. Giá, phạm vi đón trả và giờ đi cần được xác nhận cho từng hành trình."
+        ],
+        [
+          "Điều khoản đang chờ phê duyệt",
+          "Thông tin pháp nhân, giấy phép, trách nhiệm dịch vụ và quy trình giải quyết khiếu nại chưa được cung cấp. Không có điều khoản pháp lý chính thức hoặc cam kết từ doanh nghiệp khác được tự áp dụng ở đây."
+        ]
+      ]
+    }
+  },
+  "faqs": [
+    [
+      "Xe có đón trả tận nhà không?",
+      "Nhà xe hỗ trợ đón trả tận nơi trong phạm vi phục vụ. Vui lòng cung cấp địa chỉ cụ thể để được xác nhận khả năng đón trả và phụ phí nếu có."
+    ],
+    [
+      "Giá xe ghép Hà Nam – Hà Nội là bao nhiêu?",
+      "Giá phụ thuộc tuyến, số hành khách và loại dịch vụ. Chỉ giá đã được xác nhận cho XE GHÉP 24H mới được công bố. Nếu chưa có giá, vui lòng liên hệ báo giá."
+    ],
+    [
+      "Đi sân bay Nội Bài nên đặt xe trước bao lâu?",
+      "Hãy liên hệ sớm và cung cấp giờ bay, nhà ga cùng số hành lý để nhà xe tư vấn. Thời gian đón được xác nhận theo hành trình cụ thể."
+    ],
+    [
+      "Có thể bao xe riêng không?",
+      "Có. Bạn có thể gửi yêu cầu bao xe 4–5 chỗ hoặc 7 chỗ. Loại xe, sức chứa thực tế và giá sẽ được nhà xe xác nhận."
+    ],
+    [
+      "Có hỗ trợ hành lý không?",
+      "Vui lòng khai báo số hành lý khi đặt xe. Nhà xe sẽ tư vấn phương tiện và khả năng tiếp nhận phù hợp."
+    ],
+    [
+      "Có thể thay đổi giờ đón không?",
+      "Liên hệ hotline hoặc Zalo kèm mã yêu cầu để được hỗ trợ. Thay đổi phụ thuộc tình hình điều phối và cần được xác nhận lại."
+    ],
+    [
+      "Chính sách hủy chuyến như thế nào?",
+      "Điều kiện hủy, hoàn tiền và phí nếu có chưa được chủ doanh nghiệp xác nhận. Vui lòng hỏi nhà xe trước khi chốt chuyến."
+    ],
+    [
+      "Làm thế nào để xác nhận đặt xe?",
+      "Gửi form chỉ tạo yêu cầu chờ xử lý. Chuyến đi chỉ được xác nhận sau khi nhà xe liên hệ và thống nhất với bạn."
+    ]
+  ]
+}

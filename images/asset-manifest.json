@@ -1,0 +1,290 @@
+[
+  {
+    "file": "/images/hero/home-desktop.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 115898,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/hero/home-mobile.webp",
+    "width": 960,
+    "height": 1200,
+    "bytes": 104172,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/hero/airport-transfer.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 183028,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/hero/hanoi-transfer.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 226918,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/hero/hanam-transfer.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 223436,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/vehicles/sedan-front.webp",
+    "width": 1440,
+    "height": 956,
+    "bytes": 153808,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/sedan-side.webp",
+    "width": 1440,
+    "height": 883,
+    "bytes": 140836,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/sedan-rear.webp",
+    "width": 1440,
+    "height": 956,
+    "bytes": 183974,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/mpv-front.webp",
+    "width": 1440,
+    "height": 956,
+    "bytes": 186628,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/mpv-side.webp",
+    "width": 1440,
+    "height": 1106,
+    "bytes": 191778,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/mpv-rear.webp",
+    "width": 1440,
+    "height": 956,
+    "bytes": 186310,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/fleet-concept.webp",
+    "width": 1440,
+    "height": 956,
+    "bytes": 291960,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/airport-transfer.webp",
+    "width": 1440,
+    "height": 956,
+    "bytes": 200948,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/vehicles/highway.webp",
+    "width": 1440,
+    "height": 955,
+    "bytes": 178910,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/branding/uniform-front.webp",
+    "width": 1440,
+    "height": 1226,
+    "bytes": 135412,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/branding/uniform-back.webp",
+    "width": 1440,
+    "height": 1226,
+    "bytes": 78984,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/branding/uniform-detail.webp",
+    "width": 1440,
+    "height": 1226,
+    "bytes": 381196,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": true
+  },
+  {
+    "file": "/images/drivers/driver-portrait.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 113350,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/drivers/driver-team.webp",
+    "width": 1440,
+    "height": 736,
+    "bytes": 179396,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/drivers/driver-welcome.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 150702,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/drivers/driver-luggage.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 148156,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/drivers/driver-door-service.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 145312,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/drivers/driver-vehicle-inspection.webp",
+    "width": 1440,
+    "height": 960,
+    "bytes": 166550,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/support/customer-support.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 132214,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/support/booking-support.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 130112,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/support/dispatch-service.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 161438,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/journey/home-pickup.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 185024,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/journey/family-private-car.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 225126,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/journey/business-travel.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 177346,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/journey/mobile-booking.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 107578,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/journey/vehicle-interior.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 147402,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  },
+  {
+    "file": "/images/journey/airport-pickup.webp",
+    "width": 1440,
+    "height": 810,
+    "bytes": 156710,
+    "classification": "ai-concept",
+    "verifiedBusinessPhoto": false,
+    "compositedIdentity": false
+  }
+]

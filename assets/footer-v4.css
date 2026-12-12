@@ -1,0 +1,39 @@
+.hr-footer {
+  background: #102c2c;
+  color: #f4f7f4;
+  padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 6vw, 6rem) 6rem;
+}
+.hr-footer .hr-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+.hr-footer h2 {
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  margin: 0 0 .7rem;
+}
+.hr-footer .logo { color: inherit; font-size: 1.65rem; }
+.hr-footer p { color: #c8d9d4; margin: .65rem 0; }
+.hr-footer ul { list-style: none; margin: 0; padding: 0; }
+.hr-footer a { color: inherit; }
+.hr-footer nav a { display: inline-flex; min-height: 36px; align-items: center; font-size: .9rem; }
+.hr-footer a:hover { text-decoration: underline; }
+.hr-footer a:focus-visible { outline: 2px solid #79d8c5; outline-offset: 3px; }
+.hr-footer .hr-footer-note {
+  display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between;
+  max-width: 1200px; margin: 2rem auto 0; padding-top: 1.25rem;
+  border-top: 1px solid #44625e; color: #c8d9d4; font-size: .82rem;
+}
+@media (max-width: 800px) {
+  .hr-footer .hr-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.55rem 1rem; }
+  .hr-footer nav a { min-height: 44px; }
+}
+@media (max-width: 340px) {
+  .hr-footer .hr-footer-grid { grid-template-columns: 1fr; }
+}
+
+.hr-office-details{display:grid;gap:.5rem;font-style:normal;line-height:1.5;overflow-wrap:anywhere}.hr-office-details a{display:inline-block;width:fit-content;text-decoration:underline;text-underline-offset:.18em}.hr-footer .hr-office-details{font-size:.88rem;color:#e6f0ec}.hr-driver-campaign{margin-block:1.5rem}

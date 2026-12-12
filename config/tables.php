@@ -1,0 +1,2 @@
+<?php
+return array_merge(require __DIR__.'/base-tables.php', ['x24_dispatch_mutex','x24_drivers','x24_vehicle_images','x24_trips','x24_trip_bookings','x24_trip_stops','x24_booking_assignments','x24_booking_assignment_history','x24_booking_access_tokens','x24_message_templates','x24_notification_logs','x24_notification_queue','x24_notification_attempts','x24_notification_webhook_events','x24_customer_notification_preferences','x24_dispatch_commands']);

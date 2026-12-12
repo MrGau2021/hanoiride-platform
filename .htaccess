@@ -1,0 +1,30 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "(?i)(^\.|ADMIN_ACCESS|INSTALL-KEY|README|\.(sqlite3?|db|sql|env|log|bak|ini|zip|json|tmp|phar)(-journal|-wal|-shm)?$)">
+  Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(?:app|storage|config|database|backups|logs|vendor|resources|tests|install)(?:/|$) - [F,L,NC]
+RewriteCond %{HTTP_HOST} ^test\.noibainow\.com$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://test.noibainow.com%{REQUEST_URI} [R=308,L,NE]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?xeghephanoihanam\.net$ [NC]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.xeghephanoihanam\.net$ [NC]
+RewriteRule ^ https://xeghephanoihanam.net%{REQUEST_URI} [R=308,L,NE]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L,QSA]
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 7 days"
+ExpiresByType image/png "access plus 7 days"
+ExpiresByType image/svg+xml "access plus 1 day"
+ExpiresByType text/css "access plus 1 hour"
+ExpiresByType application/javascript "access plus 1 hour"
+</IfModule>

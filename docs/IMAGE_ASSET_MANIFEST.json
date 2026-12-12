@@ -1,0 +1,9 @@
+{
+  "actual_generated_asset_count": 2,
+  "assets": [
+    {"path":"assets/images/hanoiride-arrival.webp","role":"desktop airport campaign","source":"built-in image generation","disclosure":"Illustrative, not actual fleet/staff","prompt":"Wide cinematic airport arrival, navy MPV and Vietnamese chauffeur to the right, quiet architectural space left, natural morning light, no text or logos."},
+    {"path":"assets/images/hanoiride-mobile.webp","role":"mobile airport campaign","source":"built-in image generation","disclosure":"Illustrative, not actual fleet/staff","prompt":"Vertical 2:3 airport arrival campaign, complete dark navy MPV and Vietnamese chauffeur lower half, quiet canopy upper half, soft morning light, no text or logos."}
+  ],
+  "pending": ["Verified actual fleet exteriors/interiors/luggage","Verified driver portraits with consent","Licensed geographic destination photographs","Airport departure/family/night campaigns","Remaining 40–60-image target library"],
+  "hotlinks": false
+}
