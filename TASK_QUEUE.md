@@ -13,3 +13,6 @@
 | WA-01 | P1 | Verify official sender and webhook | Sender/template access, delivery evidence and owner-approved rollout | Pending |
 | REL-01 | P1 | Build and verify release ZIP | Clean extraction and upgrade preserve configuration/media/data | Pending |
 | RUN-01 | P2 | Design local runner implementation | Owner-approved issue identity, limited checkout, cancellation and PR controls | Proposal only |
+
+| SEC-01 | P0 | Remove public personal test recipient and enforce send permission | Private server recipient, deny default, notification RBAC, no external sends during tests | Implemented on task/security-foundation |
+| SEC-02 | P0 | Complete full application security review | Evidence for uploads, sessions, private links, SSRF, dispatch and pricing | Pending |
