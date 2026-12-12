@@ -15,3 +15,9 @@ Extract the final update archive into a clean test copy, verify data/config/medi
 Rollback by restoring previous application files with the matching compatible database backup if schema changed. Do not blindly overwrite newer bookings with an old backup. Prefer backward-compatible additive schema changes and a tested recovery procedure.
 
 Available isolated checks include PHP syntax, scripts/audit-home-062.php and scripts/audit-hanoiride-whatsapp.php. Review each audit preconditions before running: some create synthetic database records or call local HTTP. The parent npm build/lint/typecheck/test commands target the legacy Next.js app.
+
+## Staging one-time WhatsApp testing
+
+Set HR_WHATSAPP_TEST_RECIPIENT privately in the hosting process environment only when a specific one-time test is separately authorized. Use E.164 format. Leave it absent to disable the test. This value is never bundled into Git or a ZIP. The operator needs both settings.manage and notifications.send permissions. Existing one-use marker records are preserved, so this change does not re-enable a completed test.
+
+No live API test or production rollout is implied by installing this change.

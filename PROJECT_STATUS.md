@@ -13,3 +13,11 @@ Hana AI, approved knowledge management, AI draft tools, AI cost dashboard and en
 Blockers for the GitHub bridge: no Git repository, branches or remote detected. GitHub CLI is absent from PATH. Repository creation/push awaits owner confirmation. No existing Git history is available for historical secret scanning. Source pattern scan found zero credential-shaped strings under its documented scope, which is not proof that all files are clean.
 
 Do not equate a ZIP filename with production acceptance. No production deployment is authorized by this setup.
+
+## 2026-12-12 — Security foundation branch
+
+Repository main is now published at MrGau2021/hanoiride-platform, baseline 1c9cf46. Development branch task/security-foundation contains the first security changes. Earlier bridge blockers above are historical.
+
+The staging one-time WhatsApp recipient now comes only from private server environment HR_WHATSAPP_TEST_RECIPIENT. Missing or malformed values disable the test. Sending requires notifications.send as well as settings.manage and CSRF. Existing operational data and schema are unchanged.
+
+Full security audit, V5 visual acceptance and Hana implementation remain open. This branch is a scoped security foundation, not platform completion.

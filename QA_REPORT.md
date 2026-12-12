@@ -14,3 +14,14 @@ Findings:
 - No new application regression or performance run was required for documentation/ignore-only setup.
 
 Prior QA evidence is recorded in PROJECT_STATUS.md. It does not establish complete V5 acceptance.
+
+## Security foundation validation — 2026-12-12
+
+- PASS: PHP application syntax checks.
+- PASS: tests/whatsapp-test-recipient.php covers absent, malformed and explicitly configured recipient.
+- PASS: 12 public homepage tariff checks.
+- PASS: isolated WhatsApp checkout, consent, mock delivery, de-duplication, webhook and opt-out. External sends 0.
+- Recovered: initial regression returned DB-CONNECTION because isolated MariaDB was stopped. Started existing test database and reran successfully.
+- Manual review: send_one_test verifies notifications.send before dispatch; UI hides send controls without that permission.
+- NOT TESTED: live sender, paid APIs, production deployment, full browser matrix.
+- No schema migration required. Existing settings, booking and one-use marker records retained.

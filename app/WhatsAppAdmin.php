@@ -58,9 +58,15 @@ function hr_wa_read_issue(array $response,string $endpoint): ?string {
     return "$endpoint: HTTP $status, mã Meta $code, mã phụ $subcode. $hint";
 }
 
+function hr_wa_test_recipient(): string {
+    $phone=trim((string)getenv('HR_WHATSAPP_TEST_RECIPIENT'));
+    return preg_match('/^\+[1-9]\d{7,14}$/D',$phone)?$phone:'';
+}
+
 function hr_wa_test_allowed(array $s): bool {
     $release=json_decode((string)@file_get_contents(ROOT.'/config/release.json'),true);
     return ($release['environment']??'')==='staging'
+        && hr_wa_test_recipient()!==''
         && $s['app_id']==='1179562634630771'
         && $s['waba_id']==='1178167874805622'
         && $s['phone_id']===HR_WA_TEST_PHONE_ID
@@ -72,7 +78,7 @@ function hr_wa_send_one_test(array $s,string $code,callable $transport): string 
     if(!hr_wa_test_allowed($s)) throw new InvalidArgumentException('Cần xác minh lại số thử và mẫu với cron tắt.');
     if(!preg_match('/^HR-[A-F0-9]{12}$/D',$code)) throw new InvalidArgumentException('Nhập mã đơn thử HanoiRide.');
     $booking=sql('SELECT * FROM x24_bookings WHERE code=?',[$code])->fetch();
-    if(!$booking||$booking['phone']!=='+84966383583'
+    if(!$booking||$booking['phone']!==hr_wa_test_recipient()
         ||!hr_wa_eligible($booking,hr_booking_metadata((int)$booking['id']))
         ||strtotime($booking['pickup_datetime']??$booking['departure'])<=time()) {
         throw new InvalidArgumentException('Cần đơn thử sắp tới, đã xác nhận giá và đã đồng ý nhận WhatsApp tại số thử.');
@@ -117,6 +123,7 @@ function hr_wa_admin(string $path): bool {
         try {
             verify_csrf();
             if(($_POST['op']??'')==='send_one_test') {
+                d5_permission($actor,'notifications.send');
                 if(($_POST['confirm_test']??'')!=='1') throw new InvalidArgumentException('Xác nhận gửi một tin thật đến số thử.');
                 $_SESSION['hr_wa_flash']=hr_wa_send_one_test($s,trim((string)($_POST['booking_code']??'')),'hr_wa_graph');
                 redirect($path);
@@ -172,12 +179,12 @@ function hr_wa_admin(string $path): bool {
     <button class="button">Lưu cấu hình</button></form>
     <form method="post"><?php csrf_field(); ?><button class="button" name="op" value="check">Kiểm tra số gửi và mẫu (không gửi tin)</button></form>
     <p>Chạy <code>app/whatsapp-cron.php</code> qua PHP CLI để xử lý hàng đợi. Hệ thống chỉ đưa đơn mới được xác nhận sau khi luồng đã bật vào hàng đợi.</p></section>
-    <?php if(hr_wa_test_allowed($s)): $test=setting('hr_wa_admin_one_test_1179562634630771',[]); ?>
+    <?php if(hr_wa_test_allowed($s)&&can('notifications.send',$actor)): $test=setting('hr_wa_admin_one_test_1179562634630771',[]); ?>
     <section class="panel"><h2>Gửi một tin thử trên staging</h2>
     <?php if($test): ?><p>Trạng thái <?=e((string)($test['status']??''))?>. HTTP <?=(int)($test['http']??0)?>, mã Meta <?=(int)($test['meta']??0)?>.</p>
     <?php else: ?><form method="post" class="editor-grid"><?php csrf_field(); ?>
     <label>Mã đơn thử đã xác nhận<input name="booking_code" maxlength="15" required></label>
-    <label class="check"><input type="checkbox" name="confirm_test" value="1" required>Gửi một tin thật đến +84966383583</label>
+    <label class="check"><input type="checkbox" name="confirm_test" value="1" required>Gửi một tin thật đến <?=e(hr_wa_test_recipient())?></label>
     <button class="button" name="op" value="send_one_test">Gửi thử một lần</button></form><?php endif; ?>
     </section><?php endif; ?>
     <section class="panel"><h2>Trạng thái 25 tin gần nhất</h2><ul><?php foreach(hr_wa_job_rows() as $row):
